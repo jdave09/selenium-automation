@@ -1,4 +1,16 @@
 {
-  "base_url": "https://the-internet.herokuapp.com",
+  "bsandboxprosolutions": {
+"base_url": "http://b.sandboxprosolutions.com",
   "browser": "chrome"
+  },
+  
+  "canteen": {
+"base_url": "https://canteen.sandboxprosolutions.com/",
+  "browser": "chrome"
+  }
+  , "ams": {
+"base_url": "https://ams.sandboxprosolutions.com/",
+  "browser": "chrome"
+  }
+
 }

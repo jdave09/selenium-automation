@@ -2,5 +2,63 @@
   "valid_user": {
     "username": "tomsmith",
     "password": "SuperSecretPassword!"
-  }
+  },
+  "nurseryTeacher_user": {
+    "username": "ndteacher",
+    "password": "Teacher@123"
+  } 
+  ,
+  "elementaryTeacher_user": {
+    "username": "edbarceñas",
+    "password": "Teacher@123"
+  } 
+  ,
+  "juniorTeacher_user": {
+    "username": "jdteacher",
+    "password": "Teacher@123"
+  } 
+  ,
+  "seniorTeacher_user": {
+    "username": "sdteacher",
+    "password": "Teacher@123"
+  } ,
+  "nurseryAdvisory_user": {
+    "username": "ndadvisory",
+    "password": "Advisory@123"
+  } 
+  ,
+  "elementaryAdvisory_user": {
+    "username": "edadvisory",
+    "password": "Advisory@123"
+  } 
+  ,
+  "juniorAdvisory_user": {
+    "username": "jdadvisory",
+    "password": "Advisory@123"
+  } 
+  ,
+  "seniorAdvisory_user": {
+    "username": "sdadvisory",
+    "password": "Advisory@123"
+  } 
+  ,
+  "principalRegistrar_user": {
+    "username": "pregistrar1",
+    "password": "principal"
+  } 
+  ,
+  "registrar_user": {
+    "username": "pregistrar",
+    "password": "@Admin123"
+  } ,
+  "canteen_user": {
+    "username": "b.sacanteen",
+    "password": "sampleaccount"
+  }  ,
+  "ams_user": {
+    "username": "b.alamoste",
+    "password": "canyoudecode?"
+  } 
+
+
 }

@@ -1,9 +1,13 @@
 import pytest
+from utils.login_helper import login
 from selenium import webdriver
 
 @pytest.fixture
-def driver():
+def logged_in():
     driver = webdriver.Chrome()
-    driver.maximize_window()
+
+    login(driver, "user", "pass")
+
     yield driver
+
     driver.quit()

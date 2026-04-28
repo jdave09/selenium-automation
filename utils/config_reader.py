@@ -1,5 +1,7 @@
 import json
 
-def get_config():
+def get_config(env):
     with open("config/config.json") as f:
-        return json.load(f)
+        data = json.load(f)
+
+    return data[env]
